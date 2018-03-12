@@ -10,7 +10,7 @@ Yes, atm we accept off-topic projects.
 
 **I don't have access to my organization folder and jobs configuration, how to fix that?**
 You probably didn't grant access to your organization while performing the first login.
-Please go to [https://github.com/settings/connections/applications/2debe3b061b244423bf5](https://github.com/settings/connections/applications/2debe3b061b244423bf5) and grant access to the organization/s
+Please go to [https://github.com/settings/connections/applications/2debe3b061b244423bf5](https://github.com/settings/connections/applications/2debe3b061b244423bf5) and grant access to the organization/s.
 
 **How to deploy my build maven artifact to the repository?**<br>
 Add the following code to your pom file:
