@@ -31,6 +31,30 @@ If you don't want to modify your POM you can define the destination repository f
 clean install org.apache.maven.plugins:maven-deploy-plugin:2.8.2:deploy -DaltSnapshotDeploymentRepository=codemc-snapshots::default::https://repo.codemc.org/repository/maven-snapshots/ -DaltReleaseDeploymentRepository=codemc-releases::default::https://repo.codemc.org/repository/maven-releases/
 ```
 
+## GitHub integration
+
+#### GitHub CommitStatus Integration:
+
+1) Go to https://github.com/settings/tokens
+2) Click "Generate new token"
+3) Name it "YOURNAME-github" and select the following scopes: repo, admin:repo_hook, admin:org_hook
+4) Click on "Generate token" and copy the code
+5) Go to https://ci.codemc.org/job/YOUR_ORG_NAME/
+6) Click Configure and under the "Projects" click the "Add" button next to the "Credentials" field.
+7) A drop down menu will open, click your org name.
+8) Enter your username and paste the token as password, then click "Add".
+9) Select the credentials in the drop down menu.
+10) Click "Save"
+
+#### GitHub AutoBuild Integration:
+
+1) Go to https://github.com/organizations/YOUR_ORG_NAME/settings/hooks
+2) Click "Add webhook"
+3) Put https://ci.codemc.org/github-webhook/ as "Payload URL" and enable "Pull request", "Push" and "Repository" events.
+4) Click on "Add webhook"
+
+
+
 ## NMS repository
 We are currently providing a Maven repository containing variuos NMS artifacts (spigot/craftbukkit).
 If you want to use it, please add the following code to your POM repositories section:
