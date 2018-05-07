@@ -50,8 +50,9 @@ clean install org.apache.maven.plugins:maven-deploy-plugin:2.8.2:deploy -DaltSna
 
 1) Go to https://github.com/organizations/YOUR_ORG_NAME/settings/hooks
 2) Click "Add webhook"
-3) Put https://ci.codemc.org/github-webhook/ as "Payload URL" and enable "Pull request", "Push" and "Repository" events.
-4) Click on "Add webhook"
+3) Put https://ci.codemc.org/github-webhook/ as the Payload URL
+4) Under the "Which events would you like to trigger this webhook?" category, select "Let me select individual events" and then enable the "Pull requests", "Pushes" and "Repositories" events.
+5) Click on "Add webhook"
 
 
 
