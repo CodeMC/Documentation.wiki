@@ -14,11 +14,12 @@
 
 ### Build
 * Write the path to your parent _pom.xml_ in "Root POM".
-* In the "Goals and options" field, set your default maven goals. If you want to deploy the artifacts to the CodeMC maven repository, see the last item of the [FAQ wiki page](https://github.com/CodeMC/CI-Documentation/wiki#faq).
+* In the "Goals and options" field, set your default maven goals. If you want to deploy the artifacts to the CodeMC maven repository, see the last item of the [FAQ wiki page](https://github.com/CodeMC/CI-Documentation/wiki#faq) "How do I deploy my build Maven artifact to the repository?".
 
 ### Post-build Actions
 * Add this post-build action: "Archive the artifacts".
-* In "Files to archive", put this: "target/*.jar", it is the default destination of the jar files.
+* In "Files to archive", put this: `target/*.jar` (default destination of the jar files) or `**/target/*.jar` if it is a multi-modules project.
+* Click on the "Advanced" button and set `**/target/original-*.jar` in the "Exclusions" field.
 
 ## Finishing
 1. Click on the "Save" button. All changes will be applied, and you will be redirected to your job page.
